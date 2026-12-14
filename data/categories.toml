@@ -1,0 +1,59 @@
+[[category]]
+id = "authoring"
+title = "Authoring"
+intro = "Write commit messages, pull requests, changelogs and READMEs."
+
+[[category]]
+id = "process"
+title = "Process"
+intro = "Habits for debugging, testing, planning and review."
+
+[[category]]
+id = "maintenance"
+title = "Maintenance"
+intro = "Upgrade dependencies and triage failing tests."
+
+[[category]]
+id = "documents"
+title = "Documents"
+intro = "PDFs, Word, PowerPoint and spreadsheets."
+
+[[category]]
+id = "development"
+title = "Development"
+intro = "Build interfaces, tools and integrations."
+
+[[category]]
+id = "git-and-ci"
+title = "Git and CI"
+intro = "Pull request comments and failing checks."
+
+[[category]]
+id = "testing-and-browser"
+title = "Testing and Browser"
+intro = "Drive a browser and capture screens."
+
+[[category]]
+id = "security"
+title = "Security"
+intro = "Review code and model threats."
+
+[[category]]
+id = "deployment"
+title = "Deployment"
+intro = "Ship an application to a hosting platform."
+
+[[category]]
+id = "design"
+title = "Design"
+intro = "Turn designs into code and make visual work."
+
+[[category]]
+id = "productivity"
+title = "Productivity"
+intro = "Documentation, writing and error tracking."
+
+[[category]]
+id = "audio"
+title = "Audio"
+intro = "Speech generation and transcription."
